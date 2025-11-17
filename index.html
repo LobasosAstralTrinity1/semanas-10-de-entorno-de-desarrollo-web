@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Maquetaciones</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #0f0f2d, #2a2a72, #6a60ff);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            min-height: 100vh;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .caja {
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            width: 260px;
+            border-radius: 18px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+            transition: 0.35s ease;
+        }
+
+        .caja:hover {
+            transform: translateY(-10px) scale(1.04);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.5);
+        }
+
+        a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.3rem;
+            font-weight: bold;
+            display: block;
+            transition: 0.3s ease;
+        }
+
+        a:hover {
+            color: #ffe27a;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Proyecto de Maquetaciones</h1>
+    <p>Selecciona una maquetación para visualizarla</p>
+
+    <div class="contenedor">
+        <div class="caja">
+            <a href="maquetacion1/index.html">⚡ Maquetación 1</a>
+        </div>
+
+        <div class="caja">
+            <a href="maquetacion2/index.html">🔥 Maquetación 2</a>
+        </div>
+
+        <div class="caja">
+            <a href="maquetacion3/index.html">🌌 Maquetación 3 (Épica)</a>
+        </div>
+    </div>
+
+</body>
+</html>

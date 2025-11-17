@@ -1,0 +1,90 @@
+body {
+    background: linear-gradient(135deg, #0f0f2d, #2a2a72, #6a60ff);
+    font-family: "Poppins", sans-serif;
+    color: white;
+    margin: 0;
+}
+
+
+.maq3 header, 
+.maq3 footer {
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 1.4rem;
+    background: linear-gradient(90deg, #6a60ff, #8f79ff);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    margin: 10px;
+    letter-spacing: 1px;
+}
+
+
+.maq3 .cuerpo {
+    display: flex;
+    height: 350px;
+    gap: 15px;
+    margin: 10px;
+}
+
+
+.maq3 nav {
+    flex: 1;
+    background: rgba(255,255,255,0.15);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    transition: 0.4s ease;
+}
+
+.maq3 nav:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.45);
+}
+
+
+.maq3 nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.maq3 nav ul li {
+    margin: 15px 0;
+}
+
+.maq3 nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.1rem;
+    padding: 10px;
+    display: block;
+    border-radius: 8px;
+    transition: 0.3s ease-in-out;
+}
+
+.maq3 nav ul li a:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateX(8px);
+}
+
+
+.maq3 main {
+    flex: 3;
+    background: rgba(255,255,255,0.12);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+    backdrop-filter: blur(8px);
+    animation: aparecer 0.8s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes aparecer {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.maq3 main h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
